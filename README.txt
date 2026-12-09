@@ -1,1 +1,1 @@
-Ikon SVG sederhana untuk proyek Servis Laptop.
+Simpan gambar/foto website Anda di folder ini. Contoh: banner-servis.jpg
